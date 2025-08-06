@@ -1,0 +1,142 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #111;
+  font-family: 'Segoe UI', sans-serif;
+  color: #f5f5f5;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #ff4757;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-bar input {
+  width: 60%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-bar button {
+  padding: 12px 20px;
+  background-color: #ff4757;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: background 0.3s ease;
+}
+
+.search-bar button:hover {
+  background-color: #e84118;
+}
+
+/* Songs */
+.song {
+  background-color: #1e1e2f;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.song:hover {
+  transform: scale(1.02);
+}
+
+.song img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.song-details {
+  flex: 1;
+}
+
+.song-details h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #fefefe;
+}
+
+.song-details p {
+  margin: 5px 0 0;
+  color: #aaa;
+}
+
+.song button {
+  background-color: #1abc9c;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.song button:hover {
+  background-color: #16a085;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-bar input, .search-bar button {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+
+  .song {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .song img {
+    margin-bottom: 10px;
+  }
+}

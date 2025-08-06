@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VibeTunes - Music Search App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>VibeTunes</h1>
+      <p>Find your favorite artist & listen to their top songs!</p>
+      <div class="search-bar">
+        <input type="text" id="artistInput" placeholder="Type an artist name...">
+        <button onclick="searchSongs()">Search</button>
+      </div>
+    </header>
+
+    <main id="songsContainer">
+      <!-- Songs will be dynamically inserted here -->
+    </main>
+
+    <footer>
+      <p>🎧 Powered by Deezer API</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
